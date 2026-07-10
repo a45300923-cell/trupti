@@ -1,0 +1,36 @@
+PROJECT: Set of tasks that must be completed with in a specified time line to achieve a specified setvof goal.
+    .project is always temparary
+    .always unigue in nature
+    .it has start and end point
+
+features:
+    
+1.project has goals and objective.
+2 communication and collaburation between the team.
+3 Risk management.
+4 funds management.
+5 project has involvement of shaeholder and stakeholder.
+6 monitoring and evaluation.
+
+project manager:
+
+project manager should have good leadership.
+project manager should have good communication.
+he should have problem solving skills.
+identigying risk at the early stage.
+knowlege about all the department.
+he should co-ordinated with the team.
+
+project consultant:
+
+project consultant is expert in particular subject/field and gives guidence
+on various aspects of project mangement and implementation.
+
+types:
+1 in-house consultant.
+2 out house consultant.
+3 indigenous consultant.
+4 foreigner consultant.
+
+imp- project consultant is not a project team member
+
